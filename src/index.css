@@ -1,0 +1,33 @@
+[theme="dark"] {
+    --background-color: #121212;
+    --background-color-second: #000000;
+    --text-color-title: #ffffff;
+    --text-color-block: #f1e3e3;
+    --border-color: #ffffff;
+    --icon-filter: brightness(0) invert(1);
+}
+
+[theme="light"] {
+    --background-color: #ffffff;
+    --background-color-second: #dde3e2;
+    --text-color-title: #000000;
+    --text-color-block: #121212;
+    --border-color: #000000;
+    --icon-filter: none;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    transition: all 0.2s ease-in-out;
+    font-family: "Comic Sans MS", sans-serif;
+    height: 100%;
+    background-color: var(--background-color);
+    color: var(--text-color-title);
+}
+
